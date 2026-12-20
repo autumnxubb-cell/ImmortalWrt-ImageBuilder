@@ -670,7 +670,8 @@ jobs:
       - name: Upload ImmortalWrt as release assets
         uses: softprops/action-gh-release@v3
         with:
-          tag_name: ${{ github.event.inputs.profile }}
+          tag_name: tr3000-256mb-openclash-rndis-25.12.2
+          target_commitish: ${{ github.sha }}
           name: ImmortalWrt-Wireless
           body_path: ${{ github.workspace }}/mediatek-filogic/info.md
           files: |
